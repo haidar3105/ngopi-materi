@@ -1,0 +1,728 @@
+{
+ "format": 1,
+ "versi": 1,
+ "terbit": "2026-12-31",
+ "pelajaran": [
+  {
+   "jalur": "py",
+   "unit": "Python lanjutan",
+   "id": "py9",
+   "nama": "While dan break",
+   "sumber": "https://docs.python.org/3/tutorial/controlflow.html",
+   "soal": [
+    {
+     "t": "I",
+     "j": "Ulangi selama syaratnya benar",
+     "isi": "<code>while</code> mengulang selama syaratnya bernilai True. Pastikan ada yang berubah di dalamnya, supaya tidak berputar selamanya.",
+     "kode": "sisa = 3\nwhile sisa > 0:\n    print(sisa)\n    sisa = sisa - 1"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "n = 1\nwhile n < 4:\n    print(n)\n    n = n + 1",
+     "a": "1\n2\n3",
+     "x": [
+      "1\n2\n3\n4",
+      "0\n1\n2\n3"
+     ],
+     "w": "Saat n menjadi 4, syarat n < 4 sudah salah."
+    },
+    {
+     "t": "I",
+     "j": "Berhenti atau lewati",
+     "isi": "<code>break</code> menghentikan pengulangan. <code>continue</code> melewati sisa putaran ini dan lanjut ke putaran berikutnya.",
+     "kode": "for i in range(5):\n    if i == 3:\n        break\n    print(i)  # 0, 1, 2"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "for i in range(4):\n    if i == 2:\n        continue\n    print(i)",
+     "a": "0\n1\n3",
+     "x": [
+      "0\n1",
+      "0\n1\n2\n3"
+     ],
+     "w": "Hanya angka 2 yang dilewati, pengulangannya tetap lanjut."
+    },
+    {
+     "t": "B",
+     "s": "Berhenti begitu teh ditemukan",
+     "kode": "for m in [\"kopi\", \"teh\", \"susu\"]:\n    if m == \"teh\":\n        ___\n    print(m)",
+     "a": "break",
+     "x": [
+      "continue",
+      "pass"
+     ],
+     "w": "break langsung keluar dari pengulangan."
+    },
+    {
+     "t": "S",
+     "s": "Ulangi selama nilai di bawah 10",
+     "p": [
+      "while",
+      "nilai",
+      "<",
+      "10",
+      ":"
+     ],
+     "x": [
+      "for",
+      "in"
+     ],
+     "w": "while diikuti syarat, lalu titik dua."
+    },
+    {
+     "t": "M",
+     "s": "Pasangkan yang cocok",
+     "p": [
+      [
+       "while",
+       "ulang selama benar"
+      ],
+      [
+       "for",
+       "ulang tiap isi"
+      ],
+      [
+       "break",
+       "berhenti"
+      ],
+      [
+       "continue",
+       "lewati putaran ini"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "jalur": "py",
+   "unit": "Python lanjutan",
+   "id": "py10",
+   "nama": "Tuple dan set",
+   "sumber": "https://docs.python.org/3/tutorial/datastructures.html",
+   "soal": [
+    {
+     "t": "I",
+     "j": "Tuple",
+     "isi": "Tuple mirip list, tetapi isinya tidak bisa diganti. Isinya bisa dibagi ke beberapa variabel sekaligus.",
+     "kode": "titik = (3, 7)\nx, y = titik\nprint(x)  # 3"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "nama, umur = (\"Sari\", 20)\nprint(umur)",
+     "a": "20",
+     "x": [
+      "Sari",
+      "('Sari', 20)"
+     ],
+     "w": "Nilai kedua masuk ke variabel kedua."
+    },
+    {
+     "t": "Q",
+     "s": "Apa yang terjadi bila isi tuple diganti?",
+     "kode": "titik = (3, 7)\ntitik[0] = 5",
+     "a": "Muncul TypeError",
+     "x": [
+      "titik menjadi (5, 7)",
+      "titik menjadi (3, 5)"
+     ],
+     "w": "Tuple tidak bisa diubah setelah dibuat."
+    },
+    {
+     "t": "I",
+     "j": "Set",
+     "isi": "Set menyimpan nilai tanpa kembar, dan urutannya tidak dijamin.",
+     "kode": "hadir = {\"Ani\", \"Budi\", \"Ani\"}\nprint(len(hadir))  # 2"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "angka = [1, 2, 2, 3, 3, 3]\nprint(len(set(angka)))",
+     "a": "3",
+     "x": [
+      "6",
+      "2"
+     ],
+     "w": "Tanpa kembar, yang tersisa 1, 2, dan 3."
+    },
+    {
+     "t": "Q",
+     "s": "Bagaimana cara membuat set kosong?",
+     "kode": null,
+     "a": "set()",
+     "x": [
+      "{}",
+      "[]"
+     ],
+     "w": "Tanda {} membuat dictionary kosong, bukan set."
+    },
+    {
+     "t": "M",
+     "s": "Pasangkan yang cocok",
+     "p": [
+      [
+       "[1, 2]",
+       "list"
+      ],
+      [
+       "(1, 2)",
+       "tuple"
+      ],
+      [
+       "{1, 2}",
+       "set"
+      ],
+      [
+       "{\"a\": 1}",
+       "dictionary"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "jalur": "py",
+   "unit": "Python lanjutan",
+   "id": "py11",
+   "nama": "List dalam satu baris",
+   "sumber": "https://docs.python.org/3/tutorial/datastructures.html",
+   "soal": [
+    {
+     "t": "I",
+     "j": "List comprehension",
+     "isi": "Buat list baru dari list lain dalam satu baris: hasilnya, lalu <code>for</code>, lalu sumbernya.",
+     "kode": "angka = [1, 2, 3]\ndobel = [n * 2 for n in angka]\nprint(dobel)  # [2, 4, 6]"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "print([n + 1 for n in [4, 5]])",
+     "a": "[5, 6]",
+     "x": [
+      "[4, 5]",
+      "[4, 5, 1]"
+     ],
+     "w": "Setiap angka ditambah 1."
+    },
+    {
+     "t": "I",
+     "j": "Sekaligus menyaring",
+     "isi": "Tambahkan <code>if</code> di belakang untuk memilih isi yang ikut.",
+     "kode": "harga = [5000, 12000, 8000]\nmurah = [h for h in harga if h < 10000]\nprint(murah)  # [5000, 8000]"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "print([n for n in range(6) if n % 2 == 0])",
+     "a": "[0, 2, 4]",
+     "x": [
+      "[1, 3, 5]",
+      "[2, 4, 6]"
+     ],
+     "w": "n % 2 == 0 berarti n habis dibagi 2, termasuk 0."
+    },
+    {
+     "t": "S",
+     "s": "Buat list kuadrat dari 0 sampai 4",
+     "p": [
+      "[",
+      "n * n",
+      "for",
+      "n",
+      "in",
+      "range(5)",
+      "]"
+     ],
+     "x": [
+      "while",
+      "{"
+     ],
+     "w": "Hasilnya ditulis dulu, baru pengulangannya."
+    },
+    {
+     "t": "T",
+     "s": "Ambil hanya angka positif",
+     "kode": "data = [-1, 4, -3, 2]\nprint([d for d in data ___ d > 0])",
+     "a": "if",
+     "w": "if di bagian akhir berfungsi sebagai penyaring."
+    }
+   ]
+  },
+  {
+   "jalur": "py",
+   "unit": "Python lanjutan",
+   "id": "py12",
+   "nama": "Menangani error",
+   "sumber": "https://docs.python.org/3/tutorial/errors.html",
+   "soal": [
+    {
+     "t": "I",
+     "j": "Jaring pengaman",
+     "isi": "Kode di dalam <code>try</code> dicoba dulu. Kalau terjadi error yang cocok, bagian <code>except</code> yang berjalan.",
+     "kode": "try:\n    umur = int(\"dua puluh\")\nexcept ValueError:\n    print(\"Tulis dengan angka, ya\")"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "try:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"Tidak bisa\")",
+     "a": "Tidak bisa",
+     "x": [
+      "0",
+      "10"
+     ],
+     "w": "Pembagian dengan nol memicu ZeroDivisionError."
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "try:\n    print(\"A\")\n    int(\"x\")\n    print(\"B\")\nexcept ValueError:\n    print(\"C\")",
+     "a": "A\nC",
+     "x": [
+      "A\nB\nC",
+      "C"
+     ],
+     "w": "Begitu error terjadi, sisa isi try dilewati."
+    },
+    {
+     "t": "M",
+     "s": "Pasangkan yang cocok",
+     "p": [
+      [
+       "ValueError",
+       "nilainya tidak cocok"
+      ],
+      [
+       "ZeroDivisionError",
+       "dibagi nol"
+      ],
+      [
+       "NameError",
+       "nama belum dikenal"
+      ],
+      [
+       "TypeError",
+       "jenis datanya keliru"
+      ]
+     ]
+    },
+    {
+     "t": "I",
+     "j": "finally",
+     "isi": "Bagian <code>finally</code> selalu berjalan, ada error atau tidak.",
+     "kode": "try:\n    print(\"Kerja\")\nfinally:\n    print(\"Beres-beres\")"
+    },
+    {
+     "t": "B",
+     "s": "Tangkap kesalahannya",
+     "kode": "try:\n    int(\"kopi\")\n___ ValueError:\n    print(\"Bukan angka\")",
+     "a": "except",
+     "x": [
+      "else",
+      "finally"
+     ],
+     "w": "except menyebut jenis error yang ditangani."
+    },
+    {
+     "t": "Q",
+     "s": "Kapan bagian except dilewati?",
+     "kode": null,
+     "a": "Saat try berjalan tanpa error",
+     "x": [
+      "Saat terjadi error",
+      "Tidak pernah dilewati"
+     ],
+     "w": "except hanya untuk error yang terjadi di dalam try."
+    }
+   ]
+  },
+  {
+   "jalur": "sql",
+   "unit": "SQL lanjutan",
+   "id": "sql9",
+   "nama": "Nama samaran dan DISTINCT",
+   "sumber": "https://www.sqlite.org/lang_select.html",
+   "soal": [
+    {
+     "t": "I",
+     "j": "AS memberi nama samaran",
+     "isi": "<code>AS</code> memberi nama baru pada kolom hasil, supaya mudah dibaca.",
+     "kode": "SELECT nama, harga * 2 AS harga_dua\nFROM menu;"
+    },
+    {
+     "t": "B",
+     "s": "Beri nama kolom hasilnya",
+     "kode": "SELECT MAX(harga) ___ termahal FROM menu",
+     "a": "AS",
+     "x": [
+      "TO",
+      "IS"
+     ],
+     "w": "AS dibaca \"sebagai\"."
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT nama, harga * 2 AS total\nFROM menu\nWHERE id = 2",
+     "a": "Es Teh | 10000",
+     "x": [
+      "Es Teh | 5000",
+      "Es Teh | total"
+     ],
+     "w": "Harga Es Teh 5000, lalu dikali 2."
+    },
+    {
+     "t": "I",
+     "j": "DISTINCT",
+     "isi": "<code>DISTINCT</code> membuang baris hasil yang kembar.",
+     "kode": "SELECT DISTINCT kategori FROM menu;"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT DISTINCT kategori\nFROM menu\nORDER BY kategori",
+     "a": "camilan\nminuman",
+     "x": [
+      "minuman\nminuman\nminuman\ncamilan\ncamilan",
+      "2"
+     ],
+     "w": "Setiap kategori hanya muncul sekali."
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT COUNT(DISTINCT menu_id)\nFROM pesanan",
+     "a": "3",
+     "x": [
+      "5",
+      "2"
+     ],
+     "w": "Ada 5 pesanan, tetapi hanya 3 menu berbeda: 1, 3, dan 4."
+    },
+    {
+     "t": "S",
+     "s": "Tampilkan kategori tanpa kembar",
+     "p": [
+      "SELECT",
+      "DISTINCT",
+      "kategori",
+      "FROM",
+      "menu"
+     ],
+     "x": [
+      "UNIQUE"
+     ],
+     "w": "DISTINCT ditulis tepat setelah SELECT."
+    }
+   ]
+  },
+  {
+   "jalur": "sql",
+   "unit": "SQL lanjutan",
+   "id": "sql10",
+   "nama": "Jika-maka dengan CASE",
+   "sumber": "https://www.sqlite.org/lang_expr.html",
+   "soal": [
+    {
+     "t": "I",
+     "j": "CASE",
+     "isi": "<code>CASE</code> memilih nilai berdasarkan syarat. Syarat diperiksa dari atas, dan yang pertama benar dipakai.",
+     "kode": "SELECT nama,\n  CASE WHEN harga < 10000 THEN 'hemat'\n       ELSE 'biasa' END\nFROM menu;"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT CASE WHEN harga > 10000\n  THEN 'mahal' ELSE 'murah' END\nFROM menu\nWHERE id = 4",
+     "a": "murah",
+     "x": [
+      "mahal",
+      "10000"
+     ],
+     "w": "Harga Pisang Goreng tepat 10000, jadi tidak lebih dari 10000."
+    },
+    {
+     "t": "B",
+     "s": "Nilai bila tidak ada syarat yang cocok",
+     "kode": "SELECT CASE WHEN harga > 20000\n  THEN 'mahal' ___ 'terjangkau' END\nFROM menu",
+     "a": "ELSE",
+     "x": [
+      "THEN",
+      "WHEN"
+     ],
+     "w": "ELSE menampung semua yang tidak cocok."
+    },
+    {
+     "t": "Q",
+     "s": "Apa hasil CASE tanpa ELSE bila tidak ada syarat yang cocok?",
+     "kode": null,
+     "a": "NULL",
+     "x": [
+      "0",
+      "Muncul error"
+     ],
+     "w": "Tanpa ELSE, hasilnya NULL."
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT SUM(CASE WHEN harga >= 10000\n  THEN 1 ELSE 0 END)\nFROM menu",
+     "a": "3",
+     "x": [
+      "2",
+      "5"
+     ],
+     "w": "Kopi Susu, Pisang Goreng, dan Roti Bakar masing-masing bernilai 1."
+    },
+    {
+     "t": "M",
+     "s": "Pasangkan yang cocok",
+     "p": [
+      [
+       "CASE",
+       "memulai pilihan"
+      ],
+      [
+       "WHEN",
+       "syaratnya"
+      ],
+      [
+       "THEN",
+       "nilai bila cocok"
+      ],
+      [
+       "END",
+       "menutup pilihan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "jalur": "sql",
+   "unit": "SQL lanjutan",
+   "id": "sql11",
+   "nama": "Query di dalam query",
+   "sumber": "https://www.sqlite.org/lang_expr.html",
+   "soal": [
+    {
+     "t": "I",
+     "j": "Subquery",
+     "isi": "Query dalam kurung dikerjakan sebagai bagian dari query lain. Hasilnya bisa dipakai sebagai pembanding.",
+     "kode": "SELECT nama FROM menu\nWHERE harga > (SELECT AVG(harga) FROM menu);"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT nama FROM menu\nWHERE harga > (SELECT AVG(harga) FROM menu)",
+     "a": "Kopi Susu\nRoti Bakar",
+     "x": [
+      "Kopi Susu\nPisang Goreng\nRoti Bakar",
+      "Roti Bakar"
+     ],
+     "w": "Rata-ratanya 10000, dan Pisang Goreng tepat 10000."
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT nama FROM menu\nWHERE harga = (SELECT MAX(harga) FROM menu)",
+     "a": "Roti Bakar",
+     "x": [
+      "15000",
+      "Kopi Susu"
+     ],
+     "w": "Subquery mencari harga tertinggi, lalu query luar mencari menunya."
+    },
+    {
+     "t": "B",
+     "s": "Cari menu yang pernah dipesan",
+     "kode": "SELECT nama FROM menu\nWHERE id ___ (SELECT menu_id FROM pesanan)",
+     "a": "IN",
+     "x": [
+      "=",
+      "NOT IN"
+     ],
+     "w": "IN cocok untuk subquery yang menghasilkan banyak baris."
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT nama FROM menu\nWHERE id NOT IN (SELECT menu_id FROM pesanan)\nORDER BY id",
+     "a": "Es Teh\nRoti Bakar",
+     "x": [
+      "Kopi Tubruk\nKopi Susu\nPisang Goreng",
+      "Es Teh"
+     ],
+     "w": "Menu 2 dan 5 tidak ada di tabel pesanan."
+    },
+    {
+     "t": "S",
+     "s": "Cari menu dengan harga termurah",
+     "p": [
+      "SELECT",
+      "nama",
+      "FROM",
+      "menu",
+      "WHERE",
+      "harga",
+      "=",
+      "(SELECT MIN(harga) FROM menu)"
+     ],
+     "x": [
+      "HAVING"
+     ],
+     "w": "Subquery ditulis di dalam kurung."
+    }
+   ]
+  },
+  {
+   "jalur": "sql",
+   "unit": "SQL lanjutan",
+   "id": "sql12",
+   "nama": "Memberi peringkat",
+   "sumber": "https://www.sqlite.org/windowfunctions.html",
+   "soal": [
+    {
+     "t": "I",
+     "j": "Fungsi jendela",
+     "isi": "Berbeda dari <code>GROUP BY</code>, fungsi dengan <code>OVER</code> tidak menggabungkan baris. Setiap baris tetap tampil dan mendapat nilainya sendiri.",
+     "kode": "SELECT nama,\n  ROW_NUMBER() OVER (ORDER BY harga DESC)\nFROM menu;"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT nama, ROW_NUMBER()\n  OVER (ORDER BY harga) AS urut\nFROM menu\nORDER BY urut\nLIMIT 2",
+     "a": "Es Teh | 1\nKopi Tubruk | 2",
+     "x": [
+      "Roti Bakar | 1\nKopi Susu | 2",
+      "Es Teh | 5000\nKopi Tubruk | 8000"
+     ],
+     "w": "Nomor diberikan dari harga termurah."
+    },
+    {
+     "t": "Q",
+     "s": "Dua baris bernilai sama dan berada di urutan pertama. Apa hasil RANK() untuk keduanya?",
+     "kode": null,
+     "a": "Sama-sama 1",
+     "x": [
+      "1 dan 2",
+      "Sama-sama 2"
+     ],
+     "w": "RANK memberi peringkat sama untuk nilai yang sama. ROW_NUMBER tetap memberi nomor berbeda."
+    },
+    {
+     "t": "I",
+     "j": "PARTITION BY",
+     "isi": "<code>PARTITION BY</code> membagi baris menjadi kelompok, dan penomorannya mulai lagi dari 1 di setiap kelompok.",
+     "kode": "SELECT nama, kategori,\n  ROW_NUMBER() OVER (\n    PARTITION BY kategori ORDER BY harga)\nFROM menu;"
+    },
+    {
+     "t": "O",
+     "s": "Apa hasil kode ini?",
+     "kode": "SELECT nama, ROW_NUMBER() OVER (\n  PARTITION BY kategori ORDER BY harga)\nFROM menu\nWHERE kategori = 'camilan'\nORDER BY harga",
+     "a": "Pisang Goreng | 1\nRoti Bakar | 2",
+     "x": [
+      "Pisang Goreng | 4\nRoti Bakar | 5",
+      "Pisang Goreng | 1\nRoti Bakar | 1"
+     ],
+     "w": "Di antara camilan, Pisang Goreng paling murah."
+    },
+    {
+     "t": "B",
+     "s": "Lengkapi fungsi jendelanya",
+     "kode": "SELECT nama, RANK() ___ (ORDER BY harga) FROM menu",
+     "a": "OVER",
+     "x": [
+      "BY",
+      "GROUP"
+     ],
+     "w": "OVER menandai fungsi jendela."
+    },
+    {
+     "t": "M",
+     "s": "Pasangkan yang cocok",
+     "p": [
+      [
+       "ROW_NUMBER",
+       "nomor selalu berbeda"
+      ],
+      [
+       "RANK",
+       "nilai sama, peringkat sama"
+      ],
+      [
+       "PARTITION BY",
+       "membagi kelompok"
+      ],
+      [
+       "ORDER BY",
+       "menentukan urutan"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ilmu": [
+  [
+   "Python",
+   "sort() tidak mengembalikan apa-apa",
+   "Metode sort() mengurutkan list yang sama lalu mengembalikan None. Kalau butuh list baru yang terurut, pakai sorted().",
+   "a = [3, 1, 2]\nprint(a.sort())  # None\nprint(a)         # [1, 2, 3]",
+   "Apa yang dikembalikan a.sort()?",
+   [
+    "None",
+    "List yang terurut",
+    "Panjang list"
+   ]
+  ],
+  [
+   "Python",
+   "Nilai bawaan yang mengingat",
+   "Nilai bawaan fungsi hanya dibuat sekali, saat fungsinya didefinisikan. Kalau nilainya list, isinya terbawa ke panggilan berikutnya.",
+   "def catat(x, isi=[]):\n    isi.append(x)\n    return isi\n\nprint(catat(1))  # [1]\nprint(catat(2))  # [1, 2]",
+   "Nilai bawaan mana yang lebih aman daripada list kosong?",
+   [
+    "None",
+    "[]",
+    "{}"
+   ]
+  ],
+  [
+   "Python",
+   "Pengulangan juga punya else",
+   "Bagian else pada for berjalan hanya bila pengulangannya selesai tanpa break. Ini berguna saat mencari sesuatu.",
+   "for n in [1, 3, 5]:\n    if n % 2 == 0:\n        break\nelse:\n    print(\"Tidak ada genap\")",
+   "Kapan else pada for dilewati?",
+   [
+    "Saat ada break",
+    "Saat listnya panjang",
+    "Selalu dilewati"
+   ]
+  ],
+  [
+   "SQL",
+   "Satu NULL bisa mengosongkan hasil",
+   "Bila daftar pada NOT IN memuat NULL, tidak ada baris yang lolos, karena SQL tidak bisa memastikan nilainya berbeda. Buang NULL dulu dengan IS NOT NULL.",
+   "SELECT 5 NOT IN (1, 2);     -- 1\nSELECT 5 NOT IN (1, NULL);  -- NULL",
+   "Apa yang perlu dibuang sebelum memakai NOT IN?",
+   [
+    "NULL",
+    "Angka nol",
+    "Teks"
+   ]
+  ],
+  [
+   "SQL",
+   "Bagi DISTINCT, NULL itu kembar",
+   "Perbandingan NULL = NULL tidak pernah benar. Namun, saat DISTINCT membuang baris kembar, dua NULL dianggap sama sehingga tersisa satu.",
+   null,
+   "Ada tiga NULL dalam satu kolom. Berapa yang tersisa setelah DISTINCT?",
+   [
+    "Satu",
+    "Tiga",
+    "Tidak ada"
+   ]
+  ]
+ ]
+}
